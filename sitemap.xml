@@ -303,4 +303,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://habjjan.com/it/discografia/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://habjjan.com/discographie/" />
   </url>
+  <url><loc>https://habjjan.com/poppsyche/</loc></url>
+  <url><loc>https://habjjan.com/poppsyche/sunglasses/</loc></url>
+  <url><loc>https://habjjan.com/poppsyche/missing/</loc></url>
 </urlset>
